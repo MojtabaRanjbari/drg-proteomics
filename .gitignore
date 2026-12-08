@@ -1,0 +1,51 @@
+# .gitignore for drg-proteomics-thesis
+# Only code and documentation go into Git.
+# Data, results, drafts and personal files never do.
+
+# --- R and RStudio ---
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+Rplots.pdf
+
+# --- Data and results folders ---
+# everything inside data/ except its README
+data/*
+!data/README.md
+results/
+
+# --- Data files anywhere ---
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.rds
+*.rda
+
+# --- Documents, images and archives ---
+*.docx
+*.doc
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.zip
+
+# --- Raw and processed proteomics files ---
+*.raw
+*.mzML
+*.mzXML
+*.wiff
+*.wiff.scan
+*.d/
+*.speclib
+*.parquet
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
