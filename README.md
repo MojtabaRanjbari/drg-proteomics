@@ -12,6 +12,7 @@ drg-proteomics/
 │   └── DRG_Proteomics.R    the analysis
 ├── data/                   put the input file here (not included)
 ├── results/                written by the script (not tracked)
+├── sessionInfo.txt         R and package versions I used
 └── .gitignore
 ```
 
@@ -59,7 +60,7 @@ Everything goes into `results/`:
 
 ## Requirements
 
-I ran it with R 4.5.1. You'll need these packages:
+I ran it with R 4.5.1 on Windows 11, using readxl 1.4.5, dplyr 1.2.1, stringr 1.6.0, ggplot2 4.0.3, ggrepel 0.9.8 and pheatmap 1.0.13. The full session details are in `sessionInfo.txt`. To install the packages:
 
 ```r
 install.packages(c("readxl", "dplyr", "stringr", "ggplot2", "ggrepel", "pheatmap"))
